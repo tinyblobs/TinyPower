@@ -1,0 +1,64 @@
+TinyPower
+---------
+
+hi. yellow blob makes FN+Q switch how hard your laptop works.
+
+
+!!! FIRST, THE ONE SERIOUS PART !!!
+
+He is ONLY for the GIGABYTE AERO X16 1VH. On any other laptop he just
+closes himself and does nothing.
+
+Okay, serious part over :)
+
+
+HOW IT WORKS
+
+  1. Open TinyPower.exe. Windows asks if you want to allow it. Click Yes.
+  2. Right-click his icon next to the clock and tick "Start with Windows".
+     Can't see it? Click the little ^ arrow down there.
+  3. Press FN+Q. Every press goes to the next one:
+
+       Eco           the lazy one
+       Balanced      the normal one
+       Performance   the "I'm gaming, leave me alone" one
+
+Or click his icon and pick one there.
+
+That's the whole manual ;-;
+
+
+HOW MUCH SLOWER IS IT REALLY?
+
+I tested it plugged in, against Performance:
+
+  Balanced      graphics 9% slower, processor the same
+  Eco           graphics 11% slower, processor 18% slower
+
+So for games use Performance. For homework it really doesn't matter :P
+
+
+QUESTIONS YOU'LL PROBABLY ASK ME ANYWAY
+
+"It says Energy Saver on and won't switch!"
+  Windows is saving battery and keeps it on Eco. Plug in, or turn off
+  Energy Saver.
+
+"FN+Q does nothing!"
+  He's probably not running. Open TinyPower.exe.
+
+"I moved the folder and now he doesn't start with Windows!"
+  He's looking for his old house. Open him, right-click his icon, untick
+  "Start with Windows" and tick it again.
+
+"What did he actually do?"
+  It's all in the file TinyPower.log. Super boring. Enjoy :P
+
+"How do I get rid of him?"
+  Right-click his icon, untick "Start with Windows", click Exit and delete
+  the folder. He'll remember this ;(
+
+
+Made for Windows 11.
+
+-dani
