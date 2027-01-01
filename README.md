@@ -7,11 +7,11 @@ hi. yellow blob makes fn+q switch how hard your laptop works.
 > [!IMPORTANT]
 > he is **only** for the gigabyte aero x16 1vh. on any other laptop he just closes himself and does nothing.
 
-**[download TinyPower](https://github.com/tinyblobs/TinyPower/releases/latest/download/TinyPower.zip)** for windows 11.
+**[download TinyPower](https://github.com/tinyblobs/TinyPower/releases/latest)** for windows 11.
 
 ### how it works
 
-1. right-click the zip and pick "extract all". put the folder somewhere like documents.
+1. get TinyPower.zip from there, right-click it and pick "extract all". put the folder somewhere like documents.
 2. open TinyPower.exe. windows asks if you want to allow it. click yes.
 3. right-click his icon next to the clock and tick "start with windows". can't see it? click the little ^ arrow down there.
 4. press fn+q. every press goes to the next one:
